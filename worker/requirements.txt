@@ -1,0 +1,22 @@
+# WebRTC VAD (CPU-based Voice Activity Detection)
+py-webrtcvad==2.0.10
+
+# Audio processing
+pydub==0.25.1
+soundfile==0.12.1
+scipy>=1.10.0
+
+# Pyannote for speaker diarization (GPU-based)
+torch==2.2.2
+torchaudio==2.2.2
+pyannote.audio==3.1.1
+pyannote.metrics==3.2.1
+
+# Audio manipulation
+ffmpeg-python==0.2.0
+
+# Google Cloud Storage
+google-cloud-storage==2.14.0
+
+# Utilities
+numpy<2.0
